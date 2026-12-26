@@ -13,5 +13,14 @@
   <h1>Привет, превью!</h1>
   <button id="main-btn">Нажми меня</button>
   <button id="danger-btn" style="background:#dc2626">Красная кнопка</button>
+  <p>Нажатий: <span id="click-count" aria-live="polite">0</span></p>
+  <script>
+    const clickCount = document.getElementById('click-count');
+    let clicks = 0;
+    document.getElementById('main-btn').addEventListener('click', () => {
+      clicks += 1;
+      clickCount.textContent = clicks;
+    });
+  </script>
 </body>
 </html>
